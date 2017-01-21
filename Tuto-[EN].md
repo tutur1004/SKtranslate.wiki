@@ -54,4 +54,4 @@ english:
 yournewlang:
     #Some traductions
 ```
-After reload config, be sure all traduction where set in `yournewlang`!!! it's very important !!!
+Before reload config, be sure all traduction where set in `yournewlang`!!! it's very important !!!
