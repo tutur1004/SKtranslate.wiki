@@ -1,4 +1,5 @@
-Welcome to the $Ktranslate wiki!# $Ktranslate
+Welcome to the $Ktranslate wiki!
+# $Ktranslate
 $Ktranslate, an skript addons in skript !
 
 Make your server international !!
