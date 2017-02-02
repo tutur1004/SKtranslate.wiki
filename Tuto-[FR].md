@@ -13,10 +13,10 @@ Perms: sktranslate.lang-reload
 
 ### Utilisation dans Skript:
 $Ktranslate peut être utilisé dans tous les effects `(send|message)`.
-Vous avez juste besoin de mettre `%translate(player, "mettre-ici-l'index-de-traduction")%`
+Vous avez juste besoin de mettre `%translate(player's uuid, "mettre-ici-l'index-de-traduction")%`
 ```yml
 #Exemple
-send "%translate(player, "exemple-message1")%" to player
+send "%translate(player's uuid, "exemple-message1")%" to player
 ```
 Le Skript ci-dessus permet d'envoyer `exemple-message1` dans la langue du joueur!
 
